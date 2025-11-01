@@ -59,4 +59,6 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-livedata-ktx:2.8.0")
     //Glide dependency
     implementation("com.github.bumptech.glide:glide:5.0.5")
+    //Bottom navigation view
+    implementation("com.google.android.material:material:1.12.0")
 }

@@ -16,7 +16,7 @@ class MainActivity : AppCompatActivity() {
         Handler(Looper.getMainLooper()).postDelayed({
             val intent = Intent(this, ProductActivity::class.java)
             startActivity(intent)
-            finish() // prevent going back to splash
+            finish()
         }, 2000)
     }
 }
